@@ -1,0 +1,27 @@
+# 构建产物
+*.exe
+bin/
+obj/
+*.pdb
+*.mdb
+
+# 编辑器
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 备份与临时文件
+*.bak
+*.bak.*
+*.tmp
+~$*
+
+# 运行时生成
+window.json
+ui.json
+violations.jsonl
+
+# Python
+__pycache__/
+*.pyc
