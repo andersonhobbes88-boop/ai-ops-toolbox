@@ -110,4 +110,14 @@ build.bat
 
 ## License
 
-MIT
+**GNU General Public License v3.0**
+
+Copyright (C) 2026 AI 运维工具箱 contributors
+
+这意味着：
+- ✅ 可以自由使用、修改、分发
+- ✅ 可以商用
+- ⚠️ **衍生作品必须同样以 GPL v3 开源**
+- ❌ 不能拿去改成闭源产品
+
+完整条款见 [LICENSE](LICENSE)。
