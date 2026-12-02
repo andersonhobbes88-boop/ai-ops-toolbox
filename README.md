@@ -13,6 +13,9 @@
 
 **系统要求**：Windows 10 / 11，自带 .NET Framework 4.x 即可，无需安装其他运行时。
 
+**首次运行被拦怎么办**：exe 没有代码签名，Windows SmartScreen 会提示「未知发布者」——
+点「更多信息」→「仍要运行」；或右键 exe → 属性 → 底部勾「解除锁定」→ 确定。
+
 ![运维页](docs/screenshots/ops.png)
 
 ## 它解决什么问题
