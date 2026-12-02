@@ -45,8 +45,8 @@
 
 ## 快速开始
 
-1. 从 [Releases](../../releases) 下载 `AI运维工具箱.exe`
-2. 双击运行
+1. 从 [Releases](../../releases) 下载 `AiOpsToolbox-v<版本>-win64-portable.exe`
+2. 双击运行（文件名可以随意改）
 
 免安装、无外部依赖（除系统自带的 .NET Framework 4.x）。单个 exe，约 80 KB。
 
