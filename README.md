@@ -3,6 +3,16 @@
 > Windows 上的单文件桌面工具，把 [Pi coding agent](https://github.com/earendil-works/pi) 生态的
 > 日常运维收进一个窗口：检查更新、升级组件、管理技能。
 
+## ⬇️ 直接下载（不想自己编译的看这里）
+
+| 平台 | 文件 | 说明 |
+|---|---|---|
+| **Windows 免安装** | [AiOpsToolbox-v1.2.0-win64-portable.exe](https://github.com/andersonhobbes88-boop/ai-ops-toolbox/releases/download/v1.2.0/AiOpsToolbox-v1.2.0-win64-portable.exe) | 双击即用，不需要管理员权限，不写注册表，放 U 盘也能跑 |
+
+> 📦 [**查看所有版本 / Release 页面**](../../releases)
+
+**系统要求**：Windows 10 / 11，自带 .NET Framework 4.x 即可，无需安装其他运行时。
+
 ![运维页](docs/screenshots/ops.png)
 
 ## 它解决什么问题
@@ -43,12 +53,13 @@
   - 已安装的标绿
   - Ctrl 多选批量安装
 
-## 快速开始
+## 三步上手
 
-1. 从 [Releases](../../releases) 下载 `AiOpsToolbox-v<版本>-win64-portable.exe`
-2. 双击运行（文件名可以随意改）
+1. **下载**：点上面的表格，或者去 [Releases](../../releases) 挑版本
+2. **双击运行**（文件名可以随意改）
+3. **首次打开**：顶部会显示检测到的 Pi / Pi Web / 飞书 CLI 版本
 
-免安装、无外部依赖（除系统自带的 .NET Framework 4.x）。单个 exe，约 80 KB。
+单文件约 80 KB，免安装，不留痕迹（配置只写 `%LOCALAPPDATA%\AIOpsToolbox\`）。
 
 ## 从源码构建
 
