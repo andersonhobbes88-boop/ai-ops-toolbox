@@ -124,14 +124,8 @@ build.bat
 
 ## License
 
-**GNU General Public License v3.0**
-
 Copyright (C) 2026 AI 运维工具箱 contributors
 
-这意味着：
-- ✅ 可以自由使用、修改、分发
-- ✅ 可以商用
-- ✅ 采用 Apache License 2.0，衍生作品可保留自己的许可，但需保留版权与许可声明
-- ❌ 不能拿去改成闭源产品
+当前 `main` 分支采用 Apache License 2.0，完整条款见 [LICENSE](LICENSE)。
 
-完整条款见 [LICENSE](LICENSE)。
+`v1.2.0` 源码归档采用 MIT License，完整条款见 [该版本的 LICENSE](https://github.com/andersonhobbes88-boop/ai-ops-toolbox/blob/v1.2.0/LICENSE)。
